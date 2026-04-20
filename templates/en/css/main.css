@@ -63,7 +63,7 @@ input[type="button"], input[type="submit"], input[type="reset"],input[type="text
 
 .HeaderM{ display: none;}
 .HeaderBg.current{ background: #FFFFFF; border-bottom: 1px solid #EEEEEE;}
-.HeaderBg.current .logo a{ background: url(../images/logo1.png) no-repeat;}
+.HeaderBg.current .logo a, .HeaderBg.current .logo h1 a{ background: url(../images/logo1.png) no-repeat;}
 .HeaderBg.current .Hlang a{color: #333; }
 .HeaderBg.current .Hsea a{ color: #333; }
 .HeaderBg.current .nav li a{ color: #333; }
@@ -73,7 +73,8 @@ input[type="button"], input[type="submit"], input[type="reset"],input[type="text
 .HeaderBg{ width: 100%; height: 72px; position: fixed; left: 0; top: 0; padding: 20px 0; z-index: 999;}
 .Header{ width: 1280px; height: 72px; position: relative;}
 .Header .logo{ float: left; width: 372px; height: 72px;}
-.Header .logo a{ display: block; width: 372px; height: 72px; background: url(../images/logo.png) no-repeat;}
+.Header .logo a, .Header .logo h1 a{ display: block; width: 372px; height: 72px; background: url(../images/logo.png) no-repeat; text-indent: -9999px;}
+.Header .logo h1{ margin: 0; padding: 0;}
 
 .Header .Hlang{ float: right; width: 38px; height: 72px; line-height: 72px; position: relative;}
 .Header .Hlang a{color: #FFFFFF; font-size: 16px;}
@@ -987,4 +988,5 @@ hr {
 
 .abinfoPC{ display:none;}
 .abinfoM{ display:block;}
+}block;}
 }
